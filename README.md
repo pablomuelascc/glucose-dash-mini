@@ -2,107 +2,112 @@
 
 <h1 align="center">Glucose Dash Mini</h1>
 
-<p align="center"><b>Solo tu glucosa, en tus pantallas de datos de siempre.</b> Un campo de datos para Garmin Edge, táctiles y de botones.<br>
-<i>Just your glucose, on the data screens you already use. A data field for Garmin Edge, touchscreen and button models.</i></p>
+<p align="center"><b>Solo tu glucosa, en tus pantallas de siempre.</b> Una app para Hammerhead Karoo con un único campo: la glucosa y su gráfica.<br>
+<i>Just your glucose, on the screens you already use. A Hammerhead Karoo app with one data field: your glucose and its chart.</i></p>
 
 <p align="center">
-<a href="https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b"><b>⬇ Instalar desde Connect IQ / Install from Connect IQ</b></a> ·
-<a href="https://pablomuelas.cc/glucose-dash/">Guía / Guide</a> ·
+<a href="https://github.com/pablomuelascc/glucose-dash-mini/releases/latest/download/app-release.apk"><b>⬇ Descargar para Karoo / Download for Karoo</b></a> ·
+<a href="#garmin">¿Garmin Edge?</a> ·
 <a href="#english">English</a>
 </p>
-
-<p align="center"><img src="docs/img/mini_hero_1440.jpg" alt="Glucose Dash Mini a pantalla entera y en un hueco de la pantalla"></p>
 
 > **No es un producto sanitario.** Enseña datos de tu propia cuenta del sensor solo como información.
 > No tomes decisiones de tratamiento con ella; confírmalo siempre con tu sensor, glucómetro o la app oficial.
 
 ## ¿Para quién es?
 
-Para quien quiere **ver la glucosa en su GPS y nada más**: sin apps nuevas en el móvil, sin cambiar sus pantallas y sin todo lo demás de Glucose Dash.
-Pones el campo en el hueco que quieras, como el de potencia o pulso, y listo.
+Para quien quiere **ver la glucosa en su Karoo y nada más**. Instalas la app, eliges de dónde sale tu glucosa y pones el campo **Glucosa** en tu perfil,
+junto a tu velocidad, altitud, potencia o lo que ya uses. No cambia nada más.
 
-Si quieres más (potencia, pulso y velocidad a todo color, avisos con pitido, botones de comida, paneles), mira
-[Glucose Dash](https://pablomuelas.cc/glucose-dash/) para Garmin Edge y para Hammerhead Karoo.
+Si quieres más (potencia, pulso y velocidad a todo color, botones de comida, paneles, la app del móvil), mira
+[Glucose Dash](https://github.com/pablomuelascc/glucose-dash). Se pueden tener las dos instaladas a la vez.
 
 ## Qué hace
 
-<p align="center">
-<img src="docs/img/mini_pantalla_2.jpg" width="31%" alt="En un hueco grande, entre tus otros campos">
-<img src="docs/img/mini_pantalla_3.jpg" width="31%" alt="En un hueco pequeño, con fondo oscuro">
-<img src="docs/img/mini_pantalla_1.jpg" width="31%" alt="A pantalla entera">
-</p>
+Un solo campo, **Glucosa**, que se adapta al hueco donde lo pongas:
 
-- **En un hueco de tu pantalla:** la glucosa en grande, la flecha de tendencia y hace cuánto llegó la lectura. Se adapta al tamaño del hueco y al fondo claro u oscuro de tu Edge.
-- **A pantalla entera:** la glucosa con su flecha, cuánto ha cambiado en 5 y en 15 minutos, mínima, máxima, media, % en rango y la gráfica de las últimas 3 horas.
-- **Colores de siempre:** en rango verde, alta amarilla, muy alta morada, baja naranja y muy baja roja. Si está muy baja o muy alta, el campo se pinta entero.
-- **La glucosa se guarda en la salida** (archivo FIT), para verla después en Garmin Connect.
-- mg/dL o mmol/L, límites a tu gusto y fondo automático, negro o blanco. En español o inglés según tu aparato.
+- **En un hueco pequeño:** la glucosa en grande con su color, la flecha de tendencia y hace cuánto llegó la lectura.
+- **En un hueco grande o a pantalla entera:** además, cuánto ha cambiado en 5 y en 15 minutos y la gráfica de las últimas 3 horas con tus límites.
+- **Colores de siempre:** en rango verde, alta amarilla, muy alta morada, baja naranja y muy baja roja.
+- **Avisos en ruta** (se pueden apagar): pitido y aviso si estás baja o alta, si lo vas a estar en unos 20 minutos o si dejan de llegar lecturas 10 minutos.
+- **La glucosa se guarda en la salida** (archivo FIT), para verla después en intervals.icu u otras webs que lean campos extra.
+- mg/dL o mmol/L y tus propios límites. En español o inglés según el idioma del Karoo.
 
 ## De dónde saca la glucosa
 
 | Fuente | Qué necesitas |
 |---|---|
 | **Nightscout / Gluroo** | La dirección de tu web (https://…) y el API secret o un token de lectura. |
-| **LibreLinkUp** | El correo y la contraseña de una cuenta **seguidora** de LibreLinkUp que aceptó la invitación del dueño del sensor. |
+| **LibreLinkUp** | El correo y la contraseña de tu cuenta de la app LibreLinkUp (la de seguidores), que siga al sensor. |
 | **Dexcom Share** | Usuario y contraseña del dueño del sensor, con Compartir activado, y la región. |
-| **xDrip+ / Juggluco** (móvil Android) | Nada que escribir: en xDrip+ activa *xDrip Web Service*; en Juggluco, *Servidor web*. Funciona sin internet. |
+| **xDrip+ / Juggluco** (móvil Android) | El Karoo conectado al punto de acceso del móvil. En xDrip+ activa *xDrip Web Service*; en Juggluco, *Servidor web*. |
 
+El Karoo necesita internet (su SIM, WiFi o el móvil por la app Hammerhead Companion), salvo con xDrip+ / Juggluco.
 LibreLinkUp y Dexcom Share son accesos no oficiales y solo de lectura.
+
+> **En iPhone:** escribe el correo y la contraseña a mano. El autorrellenado a veces pone una contraseña guardada que no es la buena.
 
 ## Instalar
 
-1. Instala **Glucose Dash Mini** desde la [tienda Connect IQ](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) (app Connect IQ del móvil).
-2. En el móvil: Garmin Connect → tu Edge → Connect IQ → Glucose Dash Mini → **Ajustes**. Elige tu fuente y rellena sus datos.
-3. En el Edge: edita una pantalla de datos, toca un hueco → **Connect IQ** → **Glucose Dash Mini**. Para verla a pantalla entera, ponla en una pantalla de un solo campo.
-4. Sal a rodar con el móvil cerca: la glucosa llega a través de Garmin Connect.
-
-## Aparatos
-
-Edge 520 Plus, 820, Explore, 530, 830, 1030 / 1030 Plus / 1030 Bontrager, 540, 550, 840, 850, 1040, 1050, 1060, Explore 2, Explore 3 / 3 Plus y MTB.
-
-En los Edge antiguos (520 Plus, 820, Explore, 530, 830 y 1030) Garmin solo deja pedir datos cada 5 minutos, así que la glucosa se actualiza cada 5 minutos.
-En los nuevos, cada minuto. El Edge 130 / 130 Plus no tiene memoria para el campo.
+1. En el móvil, abre este enlace: **https://github.com/pablomuelascc/glucose-dash-mini/releases/latest/download/app-release.apk**
+   y compártelo con la app **Hammerhead Companion** (o instálalo por USB con `adb install`). El Karoo lo instala solo.
+2. En el Karoo, abre **Glucose Dash Mini**, elige tu fuente y rellena sus datos. Abajo verás «Última lectura…» cuando funcione.
+3. En el Karoo: Perfiles → tu perfil → una página → toca un hueco → **Glucose Dash Mini** → **Glucosa**. Para ver la gráfica, dale un hueco grande o una página entera.
+4. Sal a rodar. Las versiones nuevas te llegarán al Karoo como cualquier otra app.
 
 ## Privacidad
 
-Sin cuentas ni servidores propios. Tus datos de acceso se guardan en los ajustes de la app en Garmin Connect y solo se envían a la fuente que elijas.
+Sin cuentas ni servidores propios. Tus datos de acceso se guardan solo en tu Karoo y solo se envían a la fuente que elijas.
 
 ## Algo falla
 
-Cuéntamelo por Instagram ([@pablomuelascc](https://www.instagram.com/pablomuelascc/)) o abre un [issue](https://github.com/pablomuelascc/glucose-dash-mini/issues), diciendo tu Edge y tu fuente.
+Cuéntamelo por Instagram ([@pablomuelascc](https://www.instagram.com/pablomuelascc/)) o abre un [issue](https://github.com/pablomuelascc/glucose-dash-mini/issues), diciendo tu Karoo, tu fuente y qué ves.
+
+---
+
+<a name="garmin"></a>
+## ¿Tienes un Garmin Edge?
+
+También hay **Glucose Dash Mini para Garmin Edge**, el mismo campo de glucosa en la [tienda Connect IQ](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b).
+Funciona en los Edge 520 Plus, 820, Explore, 530, 830, 1030 / Plus / Bontrager, 540, 550, 840, 850, 1040, 1050, 1060, Explore 2, Explore 3 / 3 Plus y MTB
+(en los antiguos, hasta el 1030, la glucosa se actualiza cada 5 minutos).
+
+<p align="center">
+<img src="docs/img/mini_pantalla_2.jpg" width="31%" alt="Garmin: en un hueco grande">
+<img src="docs/img/mini_pantalla_3.jpg" width="31%" alt="Garmin: en un hueco pequeño">
+<img src="docs/img/mini_pantalla_1.jpg" width="31%" alt="Garmin: a pantalla entera">
+</p>
+
+Instalar en Garmin: instálala desde Connect IQ, ponle tu fuente en Garmin Connect → tu Edge → Connect IQ → Glucose Dash Mini → Ajustes,
+y añade el campo en una pantalla de datos → Connect IQ → Glucose Dash Mini.
 
 ---
 
 <a name="english"></a>
 ## English
 
-**Just your glucose, on the data screens you already use.** A Connect IQ data field for Garmin Edge, touchscreen and button models.
+**Just your glucose, on the screens you already use.** A Hammerhead Karoo app with one data field, **Glucose**, for riders who want their glucose on the Karoo
+and nothing else. Put it on your profile next to speed, altitude, power or whatever you already use. Want more (food buttons, panels, the phone app)?
+See [Glucose Dash](https://github.com/pablomuelascc/glucose-dash); both can be installed at the same time.
 
-For riders who want **their glucose on the bike computer and nothing else**: no new phone app, no changes to your screens, none of the rest of Glucose Dash.
-Put the field in any slot, like power or heart rate, and ride.
+- **Small slot:** big glucose in its colour, trend arrow and how old the reading is.
+- **Big slot or full page:** also the change over 5 and 15 minutes and a chart of the last 3 hours with your limits.
+- **Ride alerts** (can be switched off): beep and pop-up when low or high, when it will be in about 20 minutes, or when readings stop for 10 minutes.
+- **Saved in the ride** (FIT file). mg/dL or mmol/L, your own limits, Spanish or English following the Karoo.
 
-- **In a slot:** big glucose, trend arrow and how old the reading is. It fits the slot size and your Edge's light or dark background.
-- **As a full page:** glucose with its arrow, the change over 5 and 15 minutes, min, max, average, time in range and a chart of the last 3 hours.
-- **Familiar colours:** in range green, high yellow, very high purple, low orange, very low red. Very low or very high fills the whole field.
-- **Saved in the ride** (FIT file), so you can see it later in Garmin Connect.
-- mg/dL or mmol/L, your own limits, and automatic, black or white background. Spanish or English, following your device.
-
-**Sources:** Nightscout / Gluroo (URL and API secret or read token), LibreLinkUp (a *follower* account), Dexcom Share (sensor owner, Share on, region),
-or xDrip+ / Juggluco on an Android phone (turn on *xDrip Web Service* / *Web server*; works without internet). LibreLinkUp and Dexcom Share are unofficial, read-only access.
+**Sources:** Nightscout / Gluroo (URL and API secret or read token), LibreLinkUp (your LibreLinkUp app account, following the sensor),
+Dexcom Share (sensor owner, Share on, region), or xDrip+ / Juggluco on an Android phone through its hotspot. LibreLinkUp and Dexcom Share are unofficial, read-only access.
 
 **Install:**
-1. Install **Glucose Dash Mini** from the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b).
-2. On your phone: Garmin Connect → your Edge → Connect IQ → Glucose Dash Mini → **Settings**. Pick your source and fill it in.
-3. On the Edge: edit a data screen, tap a slot → **Connect IQ** → **Glucose Dash Mini**. For the full page, use a one-field screen.
-4. Ride with your phone nearby: glucose comes through Garmin Connect.
+1. On your phone open **https://github.com/pablomuelascc/glucose-dash-mini/releases/latest/download/app-release.apk** and share it to the **Hammerhead Companion** app (or `adb install`).
+2. On the Karoo open **Glucose Dash Mini**, pick your source and fill it in; "Last reading…" shows when it works.
+3. Profiles → your profile → a page → tap a slot → **Glucose Dash Mini** → **Glucose**. Give it a big slot or a whole page for the chart.
+4. Ride. New versions reach your Karoo like any other app.
 
-**Devices:** Edge 520 Plus, 820, Explore, 530, 830, 1030 / Plus / Bontrager, 540, 550, 840, 850, 1040, 1050, 1060, Explore 2, Explore 3 / 3 Plus and MTB.
-On the older ones (520 Plus, 820, Explore, 530, 830, 1030) Garmin only allows a request every 5 minutes, so glucose updates every 5 minutes; on the newer ones, every minute.
+**Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini.
 
-**Privacy:** no accounts or servers of ours. Your login details stay in the app settings in Garmin Connect and only go to the source you pick.
+**Privacy:** no accounts or servers of ours. Your login details stay on your Karoo and only go to the source you pick.
 
 **Not a medical device.** Do not use it for treatment decisions; always check your sensor, meter or official app.
 
-Want more (full-colour power, heart rate and speed, beeps, food buttons, panels)? See [Glucose Dash](https://pablomuelas.cc/glucose-dash/) for Garmin Edge and Hammerhead Karoo.
-
-Made by Pablo Muelas ([@pablomuelascc](https://www.instagram.com/pablomuelascc/)), cycling with type 1 diabetes · [pablomuelas.cc](https://pablomuelas.cc)
+Built on [Pangu Dash](https://github.com/mschache/pangu-dash) (Apache 2.0). Made by Pablo Muelas ([@pablomuelascc](https://www.instagram.com/pablomuelascc/)), cycling with type 1 diabetes · [pablomuelas.cc](https://pablomuelas.cc)
