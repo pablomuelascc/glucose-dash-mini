@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/mini_portada_500.jpg" width="140" alt="Glucose Dash Mini"></p>
+<p align="center"><img src="docs/img/icon.png" width="110" alt="Glucose Dash Mini"></p>
 
 <h1 align="center">Glucose Dash Mini</h1>
 
@@ -7,9 +7,16 @@
 
 <p align="center">
 <a href="https://github.com/pablomuelascc/glucose-dash-mini/releases/latest/download/app-release.apk"><b>⬇ Descargar para Karoo / Download for Karoo</b></a> ·
+<a href="#versiones">Versiones</a> ·
 <a href="#garmin">¿Garmin Edge?</a> ·
 <a href="#english">English</a>
 </p>
+
+<p align="center">
+<img src="docs/img/karoo_mini.jpg" width="62%" alt="El campo Glucosa a pantalla entera: en rango y baja con el tema claro">
+<img src="docs/img/karoo_mini_huecos.jpg" width="31%" alt="El campo Glucosa en un hueco de media página y en una fila">
+</p>
+<p align="center"><sub>Con datos de ejemplo. Izquierda: a página entera (en rango; baja con el tema claro). Derecha: en media página y en una fila.</sub></p>
 
 > **No es un producto sanitario.** Enseña datos de tu propia cuenta del sensor solo como información.
 > No tomes decisiones de tratamiento con ella; confírmalo siempre con tu sensor, glucómetro o la app oficial.
@@ -63,6 +70,16 @@ Sin cuentas ni servidores propios. Tus datos de acceso se guardan solo en tu Kar
 
 Cuéntamelo por Instagram ([@pablomuelascc](https://www.instagram.com/pablomuelascc/)) o abre un [issue](https://github.com/pablomuelascc/glucose-dash-mini/issues), diciendo tu Karoo, tu fuente y qué ves.
 
+<a name="versiones"></a>
+## Versiones
+
+| Versión | Fecha | Qué cambia |
+|---|---|---|
+| **1.0.4** | 20/12/2026 | **LibreLinkUp arreglado.** Abbott empezó a rechazar las versiones antiguas de su app y la Mini enseñaba «LibreLinkUp: cierra sesión en su app y vuelve a entrar» aunque el correo y la contraseña estuvieran bien. Ahora entra como una versión actual de LibreLinkUp. |
+| **1.0.3** | 14/12/2026 | Primera versión para Karoo: el campo **Glucosa** (número, flecha, cambio en 5 y 15 min y las últimas 3 horas), avisos de baja y alta en ruta, la glucosa guardada en el FIT y las cuatro fuentes. Se instala junto a la Glucose Dash completa. |
+
+Las versiones anteriores a la 1.0.3 eran solo de la Mini para Garmin (abajo).
+
 ---
 
 <a name="garmin"></a>
@@ -70,7 +87,7 @@ Cuéntamelo por Instagram ([@pablomuelascc](https://www.instagram.com/pablomuela
 
 También hay **Glucose Dash Mini para Garmin Edge**, el mismo campo de glucosa en la [tienda Connect IQ](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b).
 Funciona en los Edge 520 Plus, 820, Explore, 530, 830, 1030 / Plus / Bontrager, 540, 550, 840, 850, 1040, 1050, 1060, Explore 2, Explore 3 / 3 Plus y MTB
-(en los antiguos, hasta el 1030, la glucosa se actualiza cada 5 minutos).
+(en los antiguos, hasta el 1030, la glucosa se actualiza cada 5 minutos). Va por la versión **1.0.6**.
 
 <p align="center">
 <img src="docs/img/mini_pantalla_2.jpg" width="31%" alt="Garmin: en un hueco grande">
@@ -80,6 +97,16 @@ Funciona en los Edge 520 Plus, 820, Explore, 530, 830, 1030 / Plus / Bontrager, 
 
 Instalar en Garmin: instálala desde Connect IQ, ponle tu fuente en Garmin Connect → tu Edge → Connect IQ → Glucose Dash Mini → Ajustes,
 y añade el campo en una pantalla de datos → Connect IQ → Glucose Dash Mini.
+
+Versiones de la Mini para Garmin:
+
+- **1.0.6** (19/12): LibreLinkUp arreglado (el mismo cambio que la 1.0.4 del Karoo).
+- **1.0.5** (18/12): en los Edge con Connect IQ 5 o más, la salida va también a la app del móvil.
+- **1.0.4** (17/12): mensajes claros cuando falla LibreLinkUp, Dexcom o Garmin Connect, y menos reintentos con una contraseña rechazada.
+- **1.0.3** (13/12): el correo de LibreLinkUp acepta «+» y ya no da «Valor no válido» con el campo vacío.
+- **1.0.2** (10/12): llega a los Edge antiguos (520 Plus, 820, Explore, 530, 830, 1030), con la glucosa cada 5 minutos.
+- **1.0.1** (10/12): fondo automático, negro o blanco, y errores más claros. Deja fuera los Edge antiguos, que desde un campo no podían pedir la glucosa (vuelven en la 1.0.2).
+- **1.0.0** (08/12): primera versión.
 
 ---
 
@@ -104,7 +131,9 @@ Dexcom Share (sensor owner, Share on, region), or xDrip+ / Juggluco on an Androi
 3. Profiles → your profile → a page → tap a slot → **Glucose Dash Mini** → **Glucose**. Give it a big slot or a whole page for the chart.
 4. Ride. New versions reach your Karoo like any other app.
 
-**Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini.
+**Versions (Karoo):** **1.0.4** (20 Dec 2026): LibreLinkUp fixed, Abbott now rejects older app versions and the Mini showed "log out of LibreLinkUp and log in again" even with the right password. **1.0.3** (14 Dec 2026): first Karoo version.
+
+**Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini (version 1.0.6, 19 Edge models).
 
 **Privacy:** no accounts or servers of ours. Your login details stay on your Karoo and only go to the source you pick.
 
