@@ -75,6 +75,7 @@ Cuéntamelo por Instagram ([@pablomuelascc](https://www.instagram.com/pablomuela
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.0.5** | 22/12/2026 | Botón **«Probar la conexión»** en los ajustes de glucosa: pide una lectura en ese momento y te dice si llega o, en palabras sencillas, qué falla. **LibreLinkUp** se adapta solo cuando Abbott pide una versión más nueva de su app. |
 | **1.0.4** | 20/12/2026 | **LibreLinkUp arreglado.** Abbott empezó a rechazar las versiones antiguas de su app y la Mini enseñaba «LibreLinkUp: cierra sesión en su app y vuelve a entrar» aunque el correo y la contraseña estuvieran bien. Ahora entra como una versión actual de LibreLinkUp. |
 | **1.0.3** | 14/12/2026 | Primera versión para Karoo: el campo **Glucosa** (número, flecha, cambio en 5 y 15 min y las últimas 3 horas), avisos de baja y alta en ruta, la glucosa guardada en el FIT y las cuatro fuentes. Se instala junto a la Glucose Dash completa. |
 
@@ -131,7 +132,7 @@ Dexcom Share (sensor owner, Share on, region), or xDrip+ / Juggluco on an Androi
 3. Profiles → your profile → a page → tap a slot → **Glucose Dash Mini** → **Glucose**. Give it a big slot or a whole page for the chart.
 4. Ride. New versions reach your Karoo like any other app.
 
-**Versions (Karoo):** **1.0.4** (20 Dec 2026): LibreLinkUp fixed, Abbott now rejects older app versions and the Mini showed "log out of LibreLinkUp and log in again" even with the right password. **1.0.3** (14 Dec 2026): first Karoo version.
+**Versions (Karoo):** **1.0.5** (22 Dec 2026): "Test connection" button in the glucose settings, and LibreLinkUp adapts by itself when Abbott asks for a newer version. **1.0.4** (20 Dec 2026): LibreLinkUp fixed, Abbott now rejects older app versions and the Mini showed "log out of LibreLinkUp and log in again" even with the right password. **1.0.3** (14 Dec 2026): first Karoo version.
 
 **Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini (version 1.0.6, 19 Edge models).
 
