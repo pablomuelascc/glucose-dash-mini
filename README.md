@@ -88,7 +88,7 @@ Las versiones anteriores a la 1.0.3 eran solo de la Mini para Garmin (abajo).
 
 También hay **Glucose Dash Mini para Garmin Edge**, el mismo campo de glucosa en la [tienda Connect IQ](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b).
 Funciona en los Edge 520 Plus, 820, Explore, 530, 830, 1030 / Plus / Bontrager, 540, 550, 840, 850, 1040, 1050, 1060, Explore 2, Explore 3 / 3 Plus y MTB
-(en los antiguos, hasta el 1030, la glucosa se actualiza cada 5 minutos). Va por la versión **1.0.6**.
+(en los antiguos, hasta el 1030, la glucosa se actualiza cada 5 minutos). Va por la versión **1.0.7**.
 
 <p align="center">
 <img src="docs/img/mini_pantalla_2.jpg" width="31%" alt="Garmin: en un hueco grande">
@@ -101,6 +101,7 @@ y añade el campo en una pantalla de datos → Connect IQ → Glucose Dash Mini.
 
 Versiones de la Mini para Garmin:
 
+- **1.0.7** (22/12): en los Edge con Connect IQ 5 o más, la salida ya no se queda atascada de camino a la app del móvil si Garmin Connect no contesta, y lo que estaba esperando se envía al empezar cada actividad.
 - **1.0.6** (19/12): LibreLinkUp arreglado (el mismo cambio que la 1.0.4 del Karoo).
 - **1.0.5** (18/12): en los Edge con Connect IQ 5 o más, la salida va también a la app del móvil.
 - **1.0.4** (17/12): mensajes claros cuando falla LibreLinkUp, Dexcom o Garmin Connect, y menos reintentos con una contraseña rechazada.
@@ -134,7 +135,7 @@ Dexcom Share (sensor owner, Share on, region), or xDrip+ / Juggluco on an Androi
 
 **Versions (Karoo):** **1.0.5** (22 Dec 2026): "Test connection" button in the glucose settings, and LibreLinkUp adapts by itself when Abbott asks for a newer version. **1.0.4** (20 Dec 2026): LibreLinkUp fixed, Abbott now rejects older app versions and the Mini showed "log out of LibreLinkUp and log in again" even with the right password. **1.0.3** (14 Dec 2026): first Karoo version.
 
-**Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini (version 1.0.6, 19 Edge models).
+**Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini (version 1.0.7, 19 Edge models). New in 1.0.7 (22 Dec 2026): on Edge computers with Connect IQ 5 or later, rides no longer get stuck on their way to the phone app when Garmin Connect does not answer.
 
 **Privacy:** no accounts or servers of ours. Your login details stay on your Karoo and only go to the source you pick.
 
