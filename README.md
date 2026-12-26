@@ -35,7 +35,7 @@ Un solo campo, **Glucosa**, que se adapta al hueco donde lo pongas:
 
 - **En un hueco pequeño:** la glucosa en grande con su color, la flecha de tendencia y hace cuánto llegó la lectura.
 - **En un hueco grande o a pantalla entera:** además, cuánto ha cambiado en 5 y en 15 minutos y la gráfica de las últimas 3 horas con tus límites.
-- **Colores de siempre:** en rango verde, alta amarilla, muy alta morada, baja naranja y muy baja roja.
+- **Colores de siempre:** en rango verde, alta morada, muy alta de un morado más fuerte, baja naranja y muy baja roja.
 - **Avisos en ruta** (se pueden apagar): pitido y aviso si estás baja o alta, si lo vas a estar en unos 20 minutos o si dejan de llegar lecturas 10 minutos.
 - **La glucosa se guarda en la salida** (archivo FIT), para verla después en intervals.icu u otras webs que lean campos extra.
 - mg/dL o mmol/L y tus propios límites. En español o inglés según el idioma del Karoo.
@@ -75,6 +75,7 @@ Cuéntamelo por Instagram ([@pablomuelascc](https://www.instagram.com/pablomuela
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.0.6** | 26/12/2026 | La glucosa **alta sale en morado** y la muy alta en un morado más fuerte. Antes, la «muy alta» y la «baja» eran del mismo naranja. |
 | **1.0.5** | 22/12/2026 | Botón **«Probar la conexión»** en los ajustes de glucosa: pide una lectura en ese momento y te dice si llega o, en palabras sencillas, qué falla. **LibreLinkUp** se adapta solo cuando Abbott pide una versión más nueva de su app. |
 | **1.0.4** | 20/12/2026 | **LibreLinkUp arreglado.** Abbott empezó a rechazar las versiones antiguas de su app y la Mini enseñaba «LibreLinkUp: cierra sesión en su app y vuelve a entrar» aunque el correo y la contraseña estuvieran bien. Ahora entra como una versión actual de LibreLinkUp. |
 | **1.0.3** | 14/12/2026 | Primera versión para Karoo: el campo **Glucosa** (número, flecha, cambio en 5 y 15 min y las últimas 3 horas), avisos de baja y alta en ruta, la glucosa guardada en el FIT y las cuatro fuentes. Se instala junto a la Glucose Dash completa. |
@@ -136,7 +137,7 @@ Dexcom Share (sensor owner, Share on, region), or xDrip+ / Juggluco on an Androi
 3. Profiles → your profile → a page → tap a slot → **Glucose Dash Mini** → **Glucose**. Give it a big slot or a whole page for the chart.
 4. Ride. New versions reach your Karoo like any other app.
 
-**Versions (Karoo):** **1.0.5** (22 Dec 2026): "Test connection" button in the glucose settings, and LibreLinkUp adapts by itself when Abbott asks for a newer version. **1.0.4** (20 Dec 2026): LibreLinkUp fixed, Abbott now rejects older app versions and the Mini showed "log out of LibreLinkUp and log in again" even with the right password. **1.0.3** (14 Dec 2026): first Karoo version.
+**Versions (Karoo):** **1.0.6** (26 Dec 2026): high glucose is purple and very high a stronger purple; before, very high and low had the same orange. **1.0.5** (22 Dec 2026): "Test connection" button in the glucose settings, and LibreLinkUp adapts by itself when Abbott asks for a newer version. **1.0.4** (20 Dec 2026): LibreLinkUp fixed, Abbott now rejects older app versions and the Mini showed "log out of LibreLinkUp and log in again" even with the right password. **1.0.3** (14 Dec 2026): first Karoo version.
 
 **Garmin Edge?** The same glucose field is in the [Connect IQ store](https://apps.garmin.com/apps/d549b62f-331e-4ca0-9734-3b75e14b643b) as Glucose Dash Mini (version 1.1.0, 19 Edge models). New in 1.1.0 (24 Dec 2026): rides no longer reach the phone app with 0 km and 0 m of climbing; beeps for low, very low and falling glucose (you can turn them off), also over the full screen if you add the Connect IQ alert on the Edge (not on the 520 Plus, 820 and Explore); high glucose in purple, LOW or HIGH in words, and the age of an old reading. 1.0.11 (23 Dec 2026): LibreLinkUp accounts with more data fit in the older Edge units. 1.0.7 (22 Dec 2026): on Edge computers with Connect IQ 5 or later, rides no longer get stuck on their way to the phone app when Garmin Connect does not answer.
 
